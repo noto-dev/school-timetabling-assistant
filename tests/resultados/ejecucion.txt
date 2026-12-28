@@ -1,0 +1,128 @@
+Batería: 110 frases {'unavailability': 10, 'preassigned_timeslot': 10, 'synchronized_lessons': 10, 'min_days_between_lessons': 10, 'max_blocks_per_day': 10, 'teacher_time_preference': 10, 'subject_time_preference': 10, 'max_consecutive_work': 10, 'avoid_gaps': 10, 'compact_days': 10, 'unknown': 10}
+Resultado esperado: {'aceptada': 98, 'rechazada': 2, 'ninguna': 10}
+[  1/110] OK                 5.8s  Alan Turing no puede venir los lunes.
+[  2/110] OK                 1.6s  El martes es imposible para Ada Lovelace.
+[  3/110] OK                 1.4s  El grupo 5to A no tiene clases el viernes.
+[  4/110] OK                 1.5s  John von Neumann no da clases en la tarde.
+[  5/110] OK                 1.7s  Ada no asiste el primer bloque del martes.
+[  6/110] OK                 1.5s  Grace no trabaja de noche.
+[  7/110] ERR extraccion     1.4s  Imposible asignarle clases a John los jueves.
+[  8/110] OK                 1.4s  El 5to A tiene libre el lunes a la mañana.
+[  9/110] OK                 1.7s  No le pongas clases a Grace el martes en el bloque 3.
+[ 10/110] OK                 1.7s  El curso 5to B no cursa los jueves por la tarde.
+[ 11/110] OK                 1.6s  Matemáticas de 5to A va el lunes a primera hora.
+[ 12/110] OK                 1.7s  La clase de Historia de 5to B tiene que ser el miércoles en el bloque 5.
+[ 13/110] OK                 1.8s  Poné Matemáticas con Alan el viernes en el bloque 2.
+[ 14/110] OK                 1.7s  Historia de 5to B va el martes a primera hora.
+[ 15/110] OK                 1.5s  Historia con Grace va el viernes a última hora.
+[ 16/110] OK                 1.5s  Asigná Física de 5to A al viernes a tercera hora.
+[ 17/110] OK                 1.5s  Programación de 5to B va el martes en el bloque 4.
+[ 18/110] OK                 1.7s  Física con Ada Lovelace va el jueves en el bloque 5.
+[ 19/110] OK                 1.6s  Programación de 5to B tiene que darse el viernes a primera hora.
+[ 20/110] OK                 1.6s  Programación con John va el miércoles en el bloque 6.
+[ 21/110] OK                 1.5s  Matemáticas y Física de 5to A van juntas.
+[ 22/110] OK                 1.6s  Las clases de Matemáticas y Física de 5to A ocurren al mismo tiempo.
+[ 23/110] OK                 1.6s  Pon Matemáticas y Física de 5to A a la misma hora.
+[ 24/110] OK                 1.9s  Matemáticas de 5to A debe coincidir con Física de 5to A.
+[ 25/110] OK                 1.4s  Sincroniza los cursos de Matemáticas y Física para 5to A.
+[ 26/110] OK                 1.5s  Matemáticas y Física de 5to A son simultáneas.
+[ 27/110] OK                 1.5s  Programa Matemáticas y Física de 5to A juntas.
+[ 28/110] OK                 1.6s  Matemáticas de 5to A y Física de 5to A se dan a la vez.
+[ 29/110] OK                 1.5s  Sincronización estricta entre Matemáticas y Física de 5to A.
+[ 30/110] OK                 1.5s  Matemáticas y Física de 5to A comparten el mismo bloque.
+[ 31/110] OK                 1.5s  Separa las clases de Matemáticas de 5to A por 2 días.
+[ 32/110] OK                 1.5s  Historia para 5to B debe tener al menos 3 días entre clases.
+[ 33/110] OK                 1.6s  Matemáticas de 5to A requiere 2 días de separación.
+[ 34/110] OK                 1.7s  Historia de 5to B se dicta cada 2 días.
+[ 35/110] OK                 1.6s  Las lecciones de Matemáticas de 5to A van separadas por 3 días.
+[ 36/110] OK                 1.8s  Espacia Historia de 5to B por 2 días.
+[ 37/110] OK                 1.8s  Matemáticas de 5to A debe distanciarse 1 día.
+[ 38/110] OK                 1.7s  Historia de 5to B requiere un salto de 1 día.
+[ 39/110] OK                 1.8s  Matemáticas de 5to A se separa por 1 día.
+[ 40/110] OK                 1.6s  Historia de 5to B no va en días pegados.
+[ 41/110] OK                 1.4s  Alan Turing da máximo 3 bloques al día.
+[ 42/110] OK                 1.7s  Ada Lovelace tiene un tope de 4 bloques por día.
+[ 43/110] OK                 1.6s  Grace Hopper no enseña más de 2 horas al día.
+[ 44/110] OK                 1.4s  El límite diario para Alan es de 4 bloques.
+[ 45/110] OK                 1.6s  Ada no debe exceder las 3 clases en un mismo día.
+[ 46/110] OK                 1.4s  Grace tiene restringido dar más de 4 lecciones diarias.
+[ 47/110] OK                 1.5s  Alan Turing dicta un máximo de 2 horas por jornada.
+[ 48/110] OK                 1.5s  Ada Lovelace solo da hasta 5 clases al día.
+[ 49/110] OK                 1.5s  Grace Hopper enseña un máximo de 5 bloques diarios.
+[ 50/110] OK                 1.3s  Alan no da más de 5 horas diarias.
+[ 51/110] OK                 1.5s  Alan prefiere la mañana.
+[ 52/110] OK                 1.6s  Grace Hopper prefiere dar clases por la tarde.
+[ 53/110] OK                 1.7s  Alan Turing quiere enseñar los martes.
+[ 54/110] OK                 1.3s  Grace prefiere el bloque 3.
+[ 55/110] OK                 1.7s  Alan prefiere los miércoles.
+[ 56/110] OK                 1.7s  Grace Hopper prefiere la mañana.
+[ 57/110] OK                 1.4s  Alan Turing prefiere el viernes.
+[ 58/110] OK                 1.5s  Grace prefiere los lunes.
+[ 59/110] OK                 1.5s  Alan prefiere dar clases a última hora.
+[ 60/110] OK                 1.5s  Grace Hopper prefiere los jueves.
+[ 61/110] OK                 1.5s  Matemáticas es mejor a la mañana.
+[ 62/110] OK                 1.5s  Física se enseña mejor por la tarde.
+[ 63/110] OK                 1.4s  Matemáticas prefiere los martes.
+[ 64/110] OK                 1.6s  Historia es ideal en el bloque 3.
+[ 65/110] OK                 1.3s  Matemáticas prefiere los miércoles.
+[ 66/110] OK                 1.4s  Historia se asimila mejor a la mañana.
+[ 67/110] OK                 1.2s  Matemáticas prefiere el viernes.
+[ 68/110] OK                 1.3s  Historia prefiere los lunes.
+[ 69/110] OK                 1.6s  Matemáticas es mejor a última hora.
+[ 70/110] OK                 1.4s  Historia prefiere los jueves.
+[ 71/110] OK                 1.4s  Alan no da más de 3 horas seguidas.
+[ 72/110] OK                 1.2s  Grace Hopper no debe trabajar más de 4 horas consecutivas.
+[ 73/110] OK                 1.8s  Alan Turing necesita descanso después de 2 horas.
+[ 74/110] OK                 1.4s  El máximo de horas continuas para Grace es 2.
+[ 75/110] OK                 1.7s  Alan no supera las 4 horas consecutivas.
+[ 76/110] OK                 1.6s  Grace Hopper da máximo 3 bloques seguidos.
+[ 77/110] OK                 1.6s  Alan Turing tiene un tope de 3 clases sin descanso.
+[ 78/110] OK                 1.4s  El límite continuo para Grace es de 3 bloques.
+[ 79/110] OK                 1.6s  Alan necesita pausa tras 2 bloques.
+[ 80/110] OK                 1.6s  Grace Hopper tiene un máximo de 4 horas sin parar.
+[ 81/110] OK                 1.3s  Que Alan no tenga huecos.
+[ 82/110] OK                 1.4s  Evita ventanas libres para Ada.
+[ 83/110] OK                 1.4s  Grace Hopper prefiere no tener huecos.
+[ 84/110] ERR clasificacion   1.5s  Alan Turing quiere un horario compacto sin saltos.
+[ 85/110] OK                 1.6s  Ada Lovelace detesta las ventanas entre clases.
+[ 86/110] OK                 1.5s  Grace no quiere horas muertas.
+[ 87/110] OK                 1.5s  Minimiza los huecos de Alan.
+[ 88/110] ERR extraccion     1.6s  Ada prefiere clases consecutivas sin pausas largas.
+[ 89/110] OK                 1.5s  Evita saltos en el horario de Grace.
+[ 90/110] OK                 1.4s  Horario sin interrupciones para Alan.
+[ 91/110] OK                 1.6s  Comprime los días de Ada.
+[ 92/110] OK                 1.5s  Agrupa las clases de Alan en pocos días.
+[ 93/110] OK                 1.8s  Minimiza los días de asistencia de Ada Lovelace.
+[ 94/110] OK                 1.4s  Comprime el horario semanal de Alan Turing.
+[ 95/110] OK                 1.9s  Ada quiere ir a la escuela la menor cantidad de días posibles.
+[ 96/110] OK                 1.6s  Alan prefiere tener días completos libres.
+[ 97/110] OK                 1.5s  Ada Lovelace pide venir pocos días.
+[ 98/110] OK                 1.4s  Alan Turing quiere su horario en la menor cantidad de días.
+[ 99/110] OK                 1.6s  Comprime los días laborables de Ada.
+[100/110] ERR clasificacion   1.5s  Agrupa las horas de Alan Turing.
+2026-12-15 21:14:57 | WARNING  | src.infrastructure.llm_interpreter | Tipo de restricción desconocido o no soportado.
+[101/110] OK                 0.6s  Hola, ¿cómo estás?
+2026-12-15 21:14:58 | WARNING  | src.infrastructure.llm_interpreter | Tipo de restricción desconocido o no soportado.
+[102/110] OK                 0.5s  Gracias, eso es todo por hoy.
+2026-12-15 21:14:58 | WARNING  | src.infrastructure.llm_interpreter | Tipo de restricción desconocido o no soportado.
+[103/110] OK                 0.6s  ¿Qué podés hacer?
+2026-12-15 21:14:59 | WARNING  | src.infrastructure.llm_interpreter | Tipo de restricción desconocido o no soportado.
+[104/110] OK                 0.7s  ¿Cómo cargo una restricción?
+2026-12-15 21:15:00 | WARNING  | src.infrastructure.llm_interpreter | Tipo de restricción desconocido o no soportado.
+[105/110] OK                 0.6s  ¿Qué tiempo va a hacer mañana?
+2026-12-15 21:15:00 | WARNING  | src.infrastructure.llm_interpreter | Tipo de restricción desconocido o no soportado.
+[106/110] OK                 0.7s  Alan Turing es muy buen profesor.
+2026-12-15 21:15:01 | WARNING  | src.infrastructure.llm_interpreter | Tipo de restricción desconocido o no soportado.
+[107/110] OK                 0.8s  ¿Cuántos grupos hay en la escuela?
+2026-12-15 21:15:02 | WARNING  | src.infrastructure.llm_interpreter | Tipo de restricción desconocido o no soportado.
+[108/110] OK                 0.6s  5to B es un grupo muy numeroso.
+2026-12-15 21:15:02 | WARNING  | src.infrastructure.llm_interpreter | Tipo de restricción desconocido o no soportado.
+[109/110] OK                 0.6s  Mostrame el horario.
+2026-12-15 21:15:03 | WARNING  | src.infrastructure.llm_interpreter | Tipo de restricción desconocido o no soportado.
+[110/110] OK                 0.5s  Borrá todo.
+
+Con el resultado esperado: 106/110
+Clasificación correcta: 108/110
+Errores por etapa: {'extraccion': 2, 'clasificacion': 2}
+Tiempo medio por frase: 1.5 s
+Listado de frases en C:\Users\noto\Desktop\Tesis Lic Final 2026\evaluacion\frases_evaluadas.md

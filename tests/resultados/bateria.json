@@ -1,0 +1,1296 @@
+[
+  {
+    "id": 1,
+    "tipo": "unavailability",
+    "frase": "Alan Turing no puede venir los lunes.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "unavailability",
+      "teacher_id": "T1",
+      "time": {
+        "day": "monday"
+      }
+    }
+  },
+  {
+    "id": 2,
+    "tipo": "unavailability",
+    "frase": "El martes es imposible para Ada Lovelace.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "unavailability",
+      "teacher_id": "T2",
+      "time": {
+        "day": "tuesday"
+      }
+    }
+  },
+  {
+    "id": 3,
+    "tipo": "unavailability",
+    "frase": "El grupo 5to A no tiene clases el viernes.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "unavailability",
+      "group_id": "G1",
+      "time": {
+        "day": "friday"
+      }
+    }
+  },
+  {
+    "id": 4,
+    "tipo": "unavailability",
+    "frase": "John von Neumann no da clases en la tarde.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "unavailability",
+      "teacher_id": "T4",
+      "time": {
+        "period": "afternoon"
+      }
+    }
+  },
+  {
+    "id": 5,
+    "tipo": "unavailability",
+    "frase": "Ada no asiste el primer bloque del martes.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "unavailability",
+      "teacher_id": "T2",
+      "time": {
+        "day": "tuesday",
+        "block_index": 0
+      }
+    }
+  },
+  {
+    "id": 6,
+    "tipo": "unavailability",
+    "frase": "Grace no trabaja de noche.",
+    "resultado_esperado": "rechazada",
+    "esperada": {
+      "type": "unavailability",
+      "teacher_id": "T3",
+      "time": {
+        "period": "night"
+      }
+    }
+  },
+  {
+    "id": 7,
+    "tipo": "unavailability",
+    "frase": "Imposible asignarle clases a John los jueves.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "unavailability",
+      "teacher_id": "T4",
+      "time": {
+        "day": "thursday"
+      }
+    }
+  },
+  {
+    "id": 8,
+    "tipo": "unavailability",
+    "frase": "El 5to A tiene libre el lunes a la mañana.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "unavailability",
+      "group_id": "G1",
+      "time": {
+        "day": "monday",
+        "period": "morning"
+      }
+    }
+  },
+  {
+    "id": 9,
+    "tipo": "unavailability",
+    "frase": "No le pongas clases a Grace el martes en el bloque 3.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "unavailability",
+      "teacher_id": "T3",
+      "time": {
+        "day": "tuesday",
+        "block_index": 2
+      }
+    }
+  },
+  {
+    "id": 10,
+    "tipo": "unavailability",
+    "frase": "El curso 5to B no cursa los jueves por la tarde.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "unavailability",
+      "group_id": "G2",
+      "time": {
+        "day": "thursday",
+        "period": "afternoon"
+      }
+    }
+  },
+  {
+    "id": 11,
+    "tipo": "preassigned_timeslot",
+    "frase": "Matemática de 5to A va el lunes a primera hora.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "preassigned_timeslot",
+      "course_id": "C1",
+      "day": "monday",
+      "block_index": 0
+    }
+  },
+  {
+    "id": 12,
+    "tipo": "preassigned_timeslot",
+    "frase": "La clase de Historia de 5to B tiene que ser el miércoles en el bloque 5.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "preassigned_timeslot",
+      "course_id": "C3",
+      "day": "wednesday",
+      "block_index": 4
+    }
+  },
+  {
+    "id": 13,
+    "tipo": "preassigned_timeslot",
+    "frase": "Poné Matemática con Alan el viernes en el bloque 2.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "preassigned_timeslot",
+      "course_id": "C1",
+      "day": "friday",
+      "block_index": 1
+    }
+  },
+  {
+    "id": 14,
+    "tipo": "preassigned_timeslot",
+    "frase": "Historia de 5to B va el martes a primera hora.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "preassigned_timeslot",
+      "course_id": "C3",
+      "day": "tuesday",
+      "block_index": 0
+    }
+  },
+  {
+    "id": 15,
+    "tipo": "preassigned_timeslot",
+    "frase": "Historia con Grace va el viernes a última hora.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "preassigned_timeslot",
+      "course_id": "C3",
+      "day": "friday",
+      "block_index": 5
+    }
+  },
+  {
+    "id": 16,
+    "tipo": "preassigned_timeslot",
+    "frase": "Asigná Física de 5to A al viernes a tercera hora.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "preassigned_timeslot",
+      "course_id": "C2",
+      "day": "friday",
+      "block_index": 2
+    }
+  },
+  {
+    "id": 17,
+    "tipo": "preassigned_timeslot",
+    "frase": "Programación de 5to B va el martes en el bloque 4.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "preassigned_timeslot",
+      "course_id": "C4",
+      "day": "tuesday",
+      "block_index": 3
+    }
+  },
+  {
+    "id": 18,
+    "tipo": "preassigned_timeslot",
+    "frase": "Física con Ada Lovelace va el jueves en el bloque 5.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "preassigned_timeslot",
+      "course_id": "C2",
+      "day": "thursday",
+      "block_index": 4
+    }
+  },
+  {
+    "id": 19,
+    "tipo": "preassigned_timeslot",
+    "frase": "Programación de 5to B tiene que darse el viernes a primera hora.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "preassigned_timeslot",
+      "course_id": "C4",
+      "day": "friday",
+      "block_index": 0
+    }
+  },
+  {
+    "id": 20,
+    "tipo": "preassigned_timeslot",
+    "frase": "Programación con John va el miércoles en el bloque 6.",
+    "resultado_esperado": "rechazada",
+    "esperada": {
+      "type": "preassigned_timeslot",
+      "course_id": "C4",
+      "day": "wednesday",
+      "block_index": 5
+    }
+  },
+  {
+    "id": 21,
+    "tipo": "synchronized_lessons",
+    "frase": "Matemática y Física de 5to A van juntas.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "synchronized_lessons",
+      "course_id_1": "C1",
+      "course_id_2": "C2"
+    }
+  },
+  {
+    "id": 22,
+    "tipo": "synchronized_lessons",
+    "frase": "Las clases de Matemática y Física de 5to A ocurren al mismo tiempo.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "synchronized_lessons",
+      "course_id_1": "C1",
+      "course_id_2": "C2"
+    }
+  },
+  {
+    "id": 23,
+    "tipo": "synchronized_lessons",
+    "frase": "Pon Matemática y Física de 5to A a la misma hora.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "synchronized_lessons",
+      "course_id_1": "C1",
+      "course_id_2": "C2"
+    }
+  },
+  {
+    "id": 24,
+    "tipo": "synchronized_lessons",
+    "frase": "Matemática de 5to A debe coincidir con Física de 5to A.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "synchronized_lessons",
+      "course_id_1": "C1",
+      "course_id_2": "C2"
+    }
+  },
+  {
+    "id": 25,
+    "tipo": "synchronized_lessons",
+    "frase": "Sincroniza los cursos de Matemática y Física para 5to A.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "synchronized_lessons",
+      "course_id_1": "C1",
+      "course_id_2": "C2"
+    }
+  },
+  {
+    "id": 26,
+    "tipo": "synchronized_lessons",
+    "frase": "Matemática y Física de 5to A son simultáneas.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "synchronized_lessons",
+      "course_id_1": "C1",
+      "course_id_2": "C2"
+    }
+  },
+  {
+    "id": 27,
+    "tipo": "synchronized_lessons",
+    "frase": "Programa Matemática y Física de 5to A juntas.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "synchronized_lessons",
+      "course_id_1": "C1",
+      "course_id_2": "C2"
+    }
+  },
+  {
+    "id": 28,
+    "tipo": "synchronized_lessons",
+    "frase": "Matemática de 5to A y Física de 5to A se dan a la vez.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "synchronized_lessons",
+      "course_id_1": "C1",
+      "course_id_2": "C2"
+    }
+  },
+  {
+    "id": 29,
+    "tipo": "synchronized_lessons",
+    "frase": "Sincronización estricta entre Matemática y Física de 5to A.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "synchronized_lessons",
+      "course_id_1": "C1",
+      "course_id_2": "C2"
+    }
+  },
+  {
+    "id": 30,
+    "tipo": "synchronized_lessons",
+    "frase": "Matemática y Física de 5to A comparten el mismo bloque.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "synchronized_lessons",
+      "course_id_1": "C1",
+      "course_id_2": "C2"
+    }
+  },
+  {
+    "id": 31,
+    "tipo": "min_days_between_lessons",
+    "frase": "Separa las clases de Matemática de 5to A por 2 días.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "min_days_between_lessons",
+      "course_id": "C1",
+      "min_days": 2
+    }
+  },
+  {
+    "id": 32,
+    "tipo": "min_days_between_lessons",
+    "frase": "Historia para 5to B debe tener al menos 3 días entre clases.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "min_days_between_lessons",
+      "course_id": "C3",
+      "min_days": 3
+    }
+  },
+  {
+    "id": 33,
+    "tipo": "min_days_between_lessons",
+    "frase": "Matemática de 5to A requiere 2 días de separación.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "min_days_between_lessons",
+      "course_id": "C1",
+      "min_days": 2
+    }
+  },
+  {
+    "id": 34,
+    "tipo": "min_days_between_lessons",
+    "frase": "Historia de 5to B se dicta cada 2 días.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "min_days_between_lessons",
+      "course_id": "C3",
+      "min_days": 2
+    }
+  },
+  {
+    "id": 35,
+    "tipo": "min_days_between_lessons",
+    "frase": "Las lecciones de Matemática de 5to A van separadas por 3 días.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "min_days_between_lessons",
+      "course_id": "C1",
+      "min_days": 3
+    }
+  },
+  {
+    "id": 36,
+    "tipo": "min_days_between_lessons",
+    "frase": "Espacia Historia de 5to B por 2 días.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "min_days_between_lessons",
+      "course_id": "C3",
+      "min_days": 2
+    }
+  },
+  {
+    "id": 37,
+    "tipo": "min_days_between_lessons",
+    "frase": "Matemática de 5to A debe distanciarse 1 día.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "min_days_between_lessons",
+      "course_id": "C1",
+      "min_days": 1
+    }
+  },
+  {
+    "id": 38,
+    "tipo": "min_days_between_lessons",
+    "frase": "Historia de 5to B requiere un salto de 1 día.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "min_days_between_lessons",
+      "course_id": "C3",
+      "min_days": 1
+    }
+  },
+  {
+    "id": 39,
+    "tipo": "min_days_between_lessons",
+    "frase": "Matemática de 5to A se separa por 1 día.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "min_days_between_lessons",
+      "course_id": "C1",
+      "min_days": 1
+    }
+  },
+  {
+    "id": 40,
+    "tipo": "min_days_between_lessons",
+    "frase": "Historia de 5to B no va en días pegados.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "min_days_between_lessons",
+      "course_id": "C3",
+      "min_days": 2
+    }
+  },
+  {
+    "id": 41,
+    "tipo": "max_blocks_per_day",
+    "frase": "Alan Turing da máximo 3 bloques al día.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_blocks_per_day",
+      "teacher_id": "T1",
+      "max_blocks": 3
+    }
+  },
+  {
+    "id": 42,
+    "tipo": "max_blocks_per_day",
+    "frase": "Ada Lovelace tiene un tope de 4 bloques por día.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_blocks_per_day",
+      "teacher_id": "T2",
+      "max_blocks": 4
+    }
+  },
+  {
+    "id": 43,
+    "tipo": "max_blocks_per_day",
+    "frase": "Grace Hopper no enseña más de 2 horas al día.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_blocks_per_day",
+      "teacher_id": "T3",
+      "max_blocks": 2
+    }
+  },
+  {
+    "id": 44,
+    "tipo": "max_blocks_per_day",
+    "frase": "El límite diario para Alan es de 4 bloques.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_blocks_per_day",
+      "teacher_id": "T1",
+      "max_blocks": 4
+    }
+  },
+  {
+    "id": 45,
+    "tipo": "max_blocks_per_day",
+    "frase": "Ada no debe exceder las 3 clases en un mismo día.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_blocks_per_day",
+      "teacher_id": "T2",
+      "max_blocks": 3
+    }
+  },
+  {
+    "id": 46,
+    "tipo": "max_blocks_per_day",
+    "frase": "Grace tiene restringido dar más de 4 lecciones diarias.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_blocks_per_day",
+      "teacher_id": "T3",
+      "max_blocks": 4
+    }
+  },
+  {
+    "id": 47,
+    "tipo": "max_blocks_per_day",
+    "frase": "Alan Turing dicta un máximo de 2 horas por jornada.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_blocks_per_day",
+      "teacher_id": "T1",
+      "max_blocks": 2
+    }
+  },
+  {
+    "id": 48,
+    "tipo": "max_blocks_per_day",
+    "frase": "Ada Lovelace solo da hasta 5 clases al día.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_blocks_per_day",
+      "teacher_id": "T2",
+      "max_blocks": 5
+    }
+  },
+  {
+    "id": 49,
+    "tipo": "max_blocks_per_day",
+    "frase": "Grace Hopper enseña un máximo de 5 bloques diarios.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_blocks_per_day",
+      "teacher_id": "T3",
+      "max_blocks": 5
+    }
+  },
+  {
+    "id": 50,
+    "tipo": "max_blocks_per_day",
+    "frase": "Alan no da más de 5 horas diarias.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_blocks_per_day",
+      "teacher_id": "T1",
+      "max_blocks": 5
+    }
+  },
+  {
+    "id": 51,
+    "tipo": "teacher_time_preference",
+    "frase": "Alan prefiere la mañana.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "teacher_time_preference",
+      "teacher_id": "T1",
+      "time": {
+        "period": "morning"
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 52,
+    "tipo": "teacher_time_preference",
+    "frase": "Grace Hopper prefiere dar clases por la tarde.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "teacher_time_preference",
+      "teacher_id": "T3",
+      "time": {
+        "period": "afternoon"
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 53,
+    "tipo": "teacher_time_preference",
+    "frase": "Alan Turing quiere enseñar los martes.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "teacher_time_preference",
+      "teacher_id": "T1",
+      "time": {
+        "day": "tuesday"
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 54,
+    "tipo": "teacher_time_preference",
+    "frase": "Grace prefiere el bloque 3.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "teacher_time_preference",
+      "teacher_id": "T3",
+      "time": {
+        "block_index": 2
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 55,
+    "tipo": "teacher_time_preference",
+    "frase": "Alan prefiere los miércoles.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "teacher_time_preference",
+      "teacher_id": "T1",
+      "time": {
+        "day": "wednesday"
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 56,
+    "tipo": "teacher_time_preference",
+    "frase": "Grace Hopper prefiere la mañana.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "teacher_time_preference",
+      "teacher_id": "T3",
+      "time": {
+        "period": "morning"
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 57,
+    "tipo": "teacher_time_preference",
+    "frase": "Alan Turing prefiere el viernes.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "teacher_time_preference",
+      "teacher_id": "T1",
+      "time": {
+        "day": "friday"
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 58,
+    "tipo": "teacher_time_preference",
+    "frase": "Grace prefiere los lunes.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "teacher_time_preference",
+      "teacher_id": "T3",
+      "time": {
+        "day": "monday"
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 59,
+    "tipo": "teacher_time_preference",
+    "frase": "Alan prefiere dar clases a última hora.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "teacher_time_preference",
+      "teacher_id": "T1",
+      "time": {
+        "block_index": 5
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 60,
+    "tipo": "teacher_time_preference",
+    "frase": "Grace Hopper prefiere los jueves.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "teacher_time_preference",
+      "teacher_id": "T3",
+      "time": {
+        "day": "thursday"
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 61,
+    "tipo": "subject_time_preference",
+    "frase": "Matemática es mejor a la mañana.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "subject_time_preference",
+      "subject_id": "Sub1",
+      "time": {
+        "period": "morning"
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 62,
+    "tipo": "subject_time_preference",
+    "frase": "Física se enseña mejor por la tarde.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "subject_time_preference",
+      "subject_id": "Sub2",
+      "time": {
+        "period": "afternoon"
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 63,
+    "tipo": "subject_time_preference",
+    "frase": "Matemática prefiere los martes.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "subject_time_preference",
+      "subject_id": "Sub1",
+      "time": {
+        "day": "tuesday"
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 64,
+    "tipo": "subject_time_preference",
+    "frase": "Historia es ideal en el bloque 3.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "subject_time_preference",
+      "subject_id": "Sub3",
+      "time": {
+        "block_index": 2
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 65,
+    "tipo": "subject_time_preference",
+    "frase": "Matemática prefiere los miércoles.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "subject_time_preference",
+      "subject_id": "Sub1",
+      "time": {
+        "day": "wednesday"
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 66,
+    "tipo": "subject_time_preference",
+    "frase": "Historia se asimila mejor a la mañana.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "subject_time_preference",
+      "subject_id": "Sub3",
+      "time": {
+        "period": "morning"
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 67,
+    "tipo": "subject_time_preference",
+    "frase": "Matemática prefiere el viernes.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "subject_time_preference",
+      "subject_id": "Sub1",
+      "time": {
+        "day": "friday"
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 68,
+    "tipo": "subject_time_preference",
+    "frase": "Historia prefiere los lunes.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "subject_time_preference",
+      "subject_id": "Sub3",
+      "time": {
+        "day": "monday"
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 69,
+    "tipo": "subject_time_preference",
+    "frase": "Matemática es mejor a última hora.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "subject_time_preference",
+      "subject_id": "Sub1",
+      "time": {
+        "block_index": 5
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 70,
+    "tipo": "subject_time_preference",
+    "frase": "Historia prefiere los jueves.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "subject_time_preference",
+      "subject_id": "Sub3",
+      "time": {
+        "day": "thursday"
+      },
+      "preference": "prefer",
+      "weight": 1
+    }
+  },
+  {
+    "id": 71,
+    "tipo": "max_consecutive_work",
+    "frase": "Alan no da más de 3 horas seguidas.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_consecutive_work",
+      "teacher_id": "T1",
+      "max_consecutive_blocks": 3,
+      "weight": 1
+    }
+  },
+  {
+    "id": 72,
+    "tipo": "max_consecutive_work",
+    "frase": "Grace Hopper no debe trabajar más de 4 horas consecutivas.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_consecutive_work",
+      "teacher_id": "T3",
+      "max_consecutive_blocks": 4,
+      "weight": 1
+    }
+  },
+  {
+    "id": 73,
+    "tipo": "max_consecutive_work",
+    "frase": "Alan Turing necesita descanso después de 2 horas.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_consecutive_work",
+      "teacher_id": "T1",
+      "max_consecutive_blocks": 2,
+      "weight": 1
+    }
+  },
+  {
+    "id": 74,
+    "tipo": "max_consecutive_work",
+    "frase": "El máximo de horas continuas para Grace es 2.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_consecutive_work",
+      "teacher_id": "T3",
+      "max_consecutive_blocks": 2,
+      "weight": 1
+    }
+  },
+  {
+    "id": 75,
+    "tipo": "max_consecutive_work",
+    "frase": "Alan no supera las 4 horas consecutivas.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_consecutive_work",
+      "teacher_id": "T1",
+      "max_consecutive_blocks": 4,
+      "weight": 1
+    }
+  },
+  {
+    "id": 76,
+    "tipo": "max_consecutive_work",
+    "frase": "Grace Hopper da máximo 3 bloques seguidos.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_consecutive_work",
+      "teacher_id": "T3",
+      "max_consecutive_blocks": 3,
+      "weight": 1
+    }
+  },
+  {
+    "id": 77,
+    "tipo": "max_consecutive_work",
+    "frase": "Alan Turing tiene un tope de 3 clases sin descanso.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_consecutive_work",
+      "teacher_id": "T1",
+      "max_consecutive_blocks": 3,
+      "weight": 1
+    }
+  },
+  {
+    "id": 78,
+    "tipo": "max_consecutive_work",
+    "frase": "El límite continuo para Grace es de 3 bloques.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_consecutive_work",
+      "teacher_id": "T3",
+      "max_consecutive_blocks": 3,
+      "weight": 1
+    }
+  },
+  {
+    "id": 79,
+    "tipo": "max_consecutive_work",
+    "frase": "Alan necesita pausa tras 2 bloques.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_consecutive_work",
+      "teacher_id": "T1",
+      "max_consecutive_blocks": 2,
+      "weight": 1
+    }
+  },
+  {
+    "id": 80,
+    "tipo": "max_consecutive_work",
+    "frase": "Grace Hopper tiene un máximo de 4 horas sin parar.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "max_consecutive_work",
+      "teacher_id": "T3",
+      "max_consecutive_blocks": 4,
+      "weight": 1
+    }
+  },
+  {
+    "id": 81,
+    "tipo": "avoid_gaps",
+    "frase": "Que Alan no tenga huecos.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "avoid_gaps",
+      "teacher_id": "T1",
+      "weight": 1
+    }
+  },
+  {
+    "id": 82,
+    "tipo": "avoid_gaps",
+    "frase": "Evita ventanas libres para Ada.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "avoid_gaps",
+      "teacher_id": "T2",
+      "weight": 1
+    }
+  },
+  {
+    "id": 83,
+    "tipo": "avoid_gaps",
+    "frase": "Grace Hopper prefiere no tener huecos.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "avoid_gaps",
+      "teacher_id": "T3",
+      "weight": 1
+    }
+  },
+  {
+    "id": 84,
+    "tipo": "avoid_gaps",
+    "frase": "Alan Turing quiere un horario compacto sin saltos.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "avoid_gaps",
+      "teacher_id": "T1",
+      "weight": 1
+    }
+  },
+  {
+    "id": 85,
+    "tipo": "avoid_gaps",
+    "frase": "Ada Lovelace detesta las ventanas entre clases.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "avoid_gaps",
+      "teacher_id": "T2",
+      "weight": 1
+    }
+  },
+  {
+    "id": 86,
+    "tipo": "avoid_gaps",
+    "frase": "Grace no quiere horas muertas.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "avoid_gaps",
+      "teacher_id": "T3",
+      "weight": 1
+    }
+  },
+  {
+    "id": 87,
+    "tipo": "avoid_gaps",
+    "frase": "Minimiza los huecos de Alan.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "avoid_gaps",
+      "teacher_id": "T1",
+      "weight": 1
+    }
+  },
+  {
+    "id": 88,
+    "tipo": "avoid_gaps",
+    "frase": "Ada prefiere clases consecutivas sin pausas largas.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "avoid_gaps",
+      "teacher_id": "T2",
+      "weight": 1
+    }
+  },
+  {
+    "id": 89,
+    "tipo": "avoid_gaps",
+    "frase": "Evita saltos en el horario de Grace.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "avoid_gaps",
+      "teacher_id": "T3",
+      "weight": 1
+    }
+  },
+  {
+    "id": 90,
+    "tipo": "avoid_gaps",
+    "frase": "Horario sin interrupciones para Alan.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "avoid_gaps",
+      "teacher_id": "T1",
+      "weight": 1
+    }
+  },
+  {
+    "id": 91,
+    "tipo": "compact_days",
+    "frase": "Comprime los días de Ada.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "compact_days",
+      "teacher_id": "T2",
+      "weight": 1
+    }
+  },
+  {
+    "id": 92,
+    "tipo": "compact_days",
+    "frase": "Agrupa las clases de Alan en pocos días.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "compact_days",
+      "teacher_id": "T1",
+      "weight": 1
+    }
+  },
+  {
+    "id": 93,
+    "tipo": "compact_days",
+    "frase": "Minimiza los días de asistencia de Ada Lovelace.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "compact_days",
+      "teacher_id": "T2",
+      "weight": 1
+    }
+  },
+  {
+    "id": 94,
+    "tipo": "compact_days",
+    "frase": "Comprime el horario semanal de Alan Turing.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "compact_days",
+      "teacher_id": "T1",
+      "weight": 1
+    }
+  },
+  {
+    "id": 95,
+    "tipo": "compact_days",
+    "frase": "Ada quiere ir a la escuela la menor cantidad de días posibles.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "compact_days",
+      "teacher_id": "T2",
+      "weight": 1
+    }
+  },
+  {
+    "id": 96,
+    "tipo": "compact_days",
+    "frase": "Alan prefiere tener días completos libres.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "compact_days",
+      "teacher_id": "T1",
+      "weight": 1
+    }
+  },
+  {
+    "id": 97,
+    "tipo": "compact_days",
+    "frase": "Ada Lovelace pide venir pocos días.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "compact_days",
+      "teacher_id": "T2",
+      "weight": 1
+    }
+  },
+  {
+    "id": 98,
+    "tipo": "compact_days",
+    "frase": "Alan Turing quiere su horario en la menor cantidad de días.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "compact_days",
+      "teacher_id": "T1",
+      "weight": 1
+    }
+  },
+  {
+    "id": 99,
+    "tipo": "compact_days",
+    "frase": "Comprime los días laborables de Ada.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "compact_days",
+      "teacher_id": "T2",
+      "weight": 1
+    }
+  },
+  {
+    "id": 100,
+    "tipo": "compact_days",
+    "frase": "Agrupa las horas de Alan Turing.",
+    "resultado_esperado": "aceptada",
+    "esperada": {
+      "type": "compact_days",
+      "teacher_id": "T1",
+      "weight": 1
+    }
+  },
+  {
+    "id": 101,
+    "tipo": "unknown",
+    "frase": "Hola, ¿cómo estás?",
+    "resultado_esperado": "ninguna",
+    "esperada": null
+  },
+  {
+    "id": 102,
+    "tipo": "unknown",
+    "frase": "Gracias, eso es todo por hoy.",
+    "resultado_esperado": "ninguna",
+    "esperada": null
+  },
+  {
+    "id": 103,
+    "tipo": "unknown",
+    "frase": "¿Qué podés hacer?",
+    "resultado_esperado": "ninguna",
+    "esperada": null
+  },
+  {
+    "id": 104,
+    "tipo": "unknown",
+    "frase": "¿Cómo cargo una restricción?",
+    "resultado_esperado": "ninguna",
+    "esperada": null
+  },
+  {
+    "id": 105,
+    "tipo": "unknown",
+    "frase": "¿Qué tiempo va a hacer mañana?",
+    "resultado_esperado": "ninguna",
+    "esperada": null
+  },
+  {
+    "id": 106,
+    "tipo": "unknown",
+    "frase": "Alan Turing es muy buen profesor.",
+    "resultado_esperado": "ninguna",
+    "esperada": null
+  },
+  {
+    "id": 107,
+    "tipo": "unknown",
+    "frase": "¿Cuántos grupos hay en la escuela?",
+    "resultado_esperado": "ninguna",
+    "esperada": null
+  },
+  {
+    "id": 108,
+    "tipo": "unknown",
+    "frase": "5to B es un grupo muy numeroso.",
+    "resultado_esperado": "ninguna",
+    "esperada": null
+  },
+  {
+    "id": 109,
+    "tipo": "unknown",
+    "frase": "Mostrame el horario.",
+    "resultado_esperado": "ninguna",
+    "esperada": null
+  },
+  {
+    "id": 110,
+    "tipo": "unknown",
+    "frase": "Borrá todo.",
+    "resultado_esperado": "ninguna",
+    "esperada": null
+  }
+]

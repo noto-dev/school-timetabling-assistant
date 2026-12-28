@@ -1,0 +1,135 @@
+{
+  "school": {
+    "id": "S1",
+    "name": "Escuela Técnica IA",
+    "working_days": [
+      "monday",
+      "tuesday",
+      "wednesday",
+      "thursday",
+      "friday"
+    ],
+    "blocks_per_day": 6,
+    "period_mappings": {
+      "morning": [
+        0,
+        1,
+        2
+      ],
+      "afternoon": [
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "knowledge_base": {
+    "teachers": [
+      {
+        "id": "T1",
+        "name": "Alan Turing"
+      },
+      {
+        "id": "T2",
+        "name": "Ada Lovelace"
+      },
+      {
+        "id": "T3",
+        "name": "Alan Rodriguez"
+      }
+    ],
+    "subjects": [
+      {
+        "id": "Sub1",
+        "name": "Matemáticas"
+      },
+      {
+        "id": "Sub2",
+        "name": "Programación"
+      }
+    ],
+    "groups": [
+      {
+        "id": "G1",
+        "name": "5to Año"
+      }
+    ],
+    "courses": [
+      {
+        "id": "C1",
+        "subject_id": "Sub1",
+        "teacher_id": "T1",
+        "group_id": "G1"
+      },
+      {
+        "id": "C2",
+        "subject_id": "Sub2",
+        "teacher_id": "T2",
+        "group_id": "G1"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "L1",
+        "course_id": "C1",
+        "duration": 2
+      },
+      {
+        "id": "L2",
+        "course_id": "C2",
+        "duration": 2
+      }
+    ]
+  },
+  "repository": {
+    "constraints": [
+      {
+        "type": "max_blocks_per_day",
+        "teacher_id": null,
+        "group_id": null,
+        "max_blocks": 3
+      },
+      {
+        "type": "unavailability",
+        "teacher_id": "T1",
+        "group_id": null,
+        "time": {
+          "day": "monday",
+          "period": null,
+          "block_index": null
+        }
+      },
+      {
+        "type": "teacher_time_preference",
+        "teacher_id": "T2",
+        "time": {
+          "day": "friday",
+          "period": "afternoon",
+          "block_index": null
+        },
+        "preference": "prefer",
+        "weight": 1
+      },
+      {
+        "type": "unavailability",
+        "teacher_id": "T1",
+        "group_id": null,
+        "time": {
+          "day": "thursday",
+          "period": null,
+          "block_index": null
+        }
+      },
+      {
+        "type": "unavailability",
+        "teacher_id": "T1",
+        "group_id": null,
+        "time": {
+          "day": null,
+          "period": "afternoon",
+          "block_index": null
+        }
+      }
+    ]
+  }
+}

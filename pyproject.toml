@@ -1,0 +1,43 @@
+# Definición de la tabla principal del proyecto según PEP 621
+[project]
+# Nombre oficial del paquete
+name = "school-timetabling-assistant"
+# Versión inicial de desarrollo
+version = "0.1.0"
+# Breve descripción académica del sistema
+description = "Sistema para la planificación de horarios escolares"
+# Archivo de documentación principal (puedes crearlo vacío por ahora)
+readme = "README.md"
+# Restricción estricta de la versión de Python para usar características modernas (tipado avanzado)
+requires-python = ">=3.12"
+
+# Lista de dependencias de producción requeridas para la arquitectura
+dependencies = [
+    # Pydantic v2 para validación estricta y serialización JSON (ConstraintIR)
+    "pydantic>=2.6.0",
+    # LangGraph para la orquestación del estado y Human-in-the-loop
+    "langgraph>=0.0.26",
+    # LangChain para la integración base con modelos de lenguaje
+    "langchain>=0.1.11",
+    # LangChain Community para la conexión específica con Ollama local
+    "langchain-community>=0.0.27",
+    # Google OR-Tools para el solver matemático CP-SAT
+    "ortools>=9.9.3963",
+    "langchain-ollama>=1.1.0",
+    # RapidFuzz para el anclaje difuso de entidades (EntityGrounder)
+    "rapidfuzz>=3.14.6",
+    # Rich y Questionary para la interfaz de línea de comandos
+    "rich>=15.0.0",
+    "questionary>=2.1.1",
+]
+
+# Dependencias opcionales exclusivas para el entorno de desarrollo y evaluación
+[project.optional-dependencies]
+dev = [
+    # Ruff como linter y formateador ultrarrápido para mantener la calidad del código
+    "ruff>=0.3.2",
+]
+
+# (Opcional pero recomendado) Si en el futuro usamos mypy para tipado estricto
+[tool.mypy]
+mypy_path = "src"

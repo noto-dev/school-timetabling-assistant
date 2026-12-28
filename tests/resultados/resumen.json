@@ -1,0 +1,98 @@
+{
+  "total": 110,
+  "tipos": {
+    "unavailability": {
+      "frases": 10,
+      "clasificacion_correcta": 10,
+      "correctas": 9,
+      "errores_por_etapa": {
+        "extraccion": 1
+      },
+      "segundos_promedio": 1.84
+    },
+    "preassigned_timeslot": {
+      "frases": 10,
+      "clasificacion_correcta": 10,
+      "correctas": 10,
+      "errores_por_etapa": {},
+      "segundos_promedio": 1.61
+    },
+    "synchronized_lessons": {
+      "frases": 10,
+      "clasificacion_correcta": 10,
+      "correctas": 10,
+      "errores_por_etapa": {},
+      "segundos_promedio": 1.57
+    },
+    "min_days_between_lessons": {
+      "frases": 10,
+      "clasificacion_correcta": 10,
+      "correctas": 10,
+      "errores_por_etapa": {},
+      "segundos_promedio": 1.68
+    },
+    "max_blocks_per_day": {
+      "frases": 10,
+      "clasificacion_correcta": 10,
+      "correctas": 10,
+      "errores_por_etapa": {},
+      "segundos_promedio": 1.5
+    },
+    "teacher_time_preference": {
+      "frases": 10,
+      "clasificacion_correcta": 10,
+      "correctas": 10,
+      "errores_por_etapa": {},
+      "segundos_promedio": 1.54
+    },
+    "subject_time_preference": {
+      "frases": 10,
+      "clasificacion_correcta": 10,
+      "correctas": 10,
+      "errores_por_etapa": {},
+      "segundos_promedio": 1.41
+    },
+    "max_consecutive_work": {
+      "frases": 10,
+      "clasificacion_correcta": 10,
+      "correctas": 10,
+      "errores_por_etapa": {},
+      "segundos_promedio": 1.57
+    },
+    "avoid_gaps": {
+      "frases": 10,
+      "clasificacion_correcta": 9,
+      "correctas": 8,
+      "errores_por_etapa": {
+        "clasificacion": 1,
+        "extraccion": 1
+      },
+      "segundos_promedio": 1.5
+    },
+    "compact_days": {
+      "frases": 10,
+      "clasificacion_correcta": 9,
+      "correctas": 9,
+      "errores_por_etapa": {
+        "clasificacion": 1
+      },
+      "segundos_promedio": 1.59
+    },
+    "unknown": {
+      "frases": 10,
+      "clasificacion_correcta": 10,
+      "correctas": 10,
+      "errores_por_etapa": {},
+      "segundos_promedio": 0.58
+    }
+  },
+  "clasificacion_correcta": 108,
+  "correctas": 106,
+  "errores_por_etapa": {
+    "extraccion": 2,
+    "clasificacion": 2
+  },
+  "segundos_promedio": 1.49,
+  "modelo": "gemma4",
+  "minutos_totales": 2.7
+}
